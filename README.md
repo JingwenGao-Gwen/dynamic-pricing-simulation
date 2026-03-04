@@ -1,24 +1,36 @@
-# dynamic-pricing-simulation
-Simulation and analysis of dynamic pricing strategies
+# Dynamic Pricing System Simulation and Strategy Analysis
 
 ## Project Overview
-This project studies a dynamic pricing system through stochastic simulation.  
-It explores how different parameter settings affect system performance, revenue, and operational outcomes.
+This project studies a threshold-based dynamic pricing problem in a queueing system.  
+Customers arrive according to a Poisson process and decide whether to join the queue based on their utility and waiting cost.  
+The main objective is to determine the optimal threshold tau at which the service price switches from a low price to a high price, in order to maximize long-run average revenue.
 
-## My Role
-I participated in building and testing the simulation model, tuning parameters, analyzing outputs, and visualizing results.
+## Core Idea
+- Queue length q is observable
+- Price p switches between a low price and a high price
+- The arrival rate depends on the probability that customer utility exceeds impatience cost
+- The system is modeled as a birth-death process
+- We compare different utility distributions and waiting-cost functions
 
-## Methods
-- Python-based simulation
-- Parameter sensitivity analysis
-- Comparative analysis of different pricing strategies
-- Result visualization
+## My Work
+- Built and tested simulation / analytical workflow in Python
+- Compared threshold policies under different assumptions
+- Analyzed stationary revenue and mean recurrence time
+- Visualized results and summarized model behavior across cases
 
 ## Files
-- `simulation.py`: main simulation code
+- `notebooks/Maximum revenue vs tau.ipynb`: main analysis notebook
+- `notebooks/Revised cases.ipynb`: revised case analysis
+- `slides/presentation-1.pdf`: project presentation with model setup and baseline cases
+- `slides/presentation-2.pdf`: revised presentation with updated cases and interpretations
 
-## Key Takeaways
-This project helped me understand how simulation can be used to evaluate pricing strategies and identify important factors affecting performance.
+## Key Topics
+- Threshold pricing policy
+- Queueing system (M/M/1 style setting)
+- Revenue optimization
+- Utility-based customer entry decision
+- Logistic / Exponential / Uniform utility cases
+- Mean recurrence time analysis
 
 ## Notes
-This repository contains a public demo version for portfolio purposes.
+This repository is a public portfolio version prepared for academic and internship application purposes.
