@@ -23,6 +23,7 @@ The main objective is to determine the optimal threshold tau at which the servic
 - `notebooks/Revised cases.ipynb`: revised case analysis
 - `slides/presentation-1.pdf`: project presentation with model setup and baseline cases
 - `slides/presentation-2.pdf`: revised presentation with updated cases and interpretations
+- UCB Learning Algorithm implementation via C++
 
 ## Key Topics
 - Threshold pricing policy
