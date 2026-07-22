@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Generated simulation data
+*.npz
+**/results/*
+!**/results/.gitkeep
+**/csv_exports/
+
+# Logs and local state
+*.log
+*.Rhistory
+.DS_Store
+Thumbs.db
+
+# Compiled binaries and build output
+*.exe
+*.o
+*.obj
+*.out
+build/
+
+# Editors
+.vscode/
+*.code-workspace
+
