@@ -1,0 +1,5 @@
+env_id,tau_star,R_star,final_arm_mode,frac_seeds_final_arm_eq_tau_star,mode_arm_last30_frac,mean_final_cum_regret,se_final_cum_regret,mean_R_over_t_final,se_R_over_t_final,num_seeds,num_periods,delta_t
+logistic_naor,8,1.428874,7,0.160,0.345,5651.942,1113.381,1.278448e-02,2.518427e-03,50,200,2210.4676
+logistic_power,5,1.691867,5,0.440,0.455,1729.127,126.683,8.645633e-03,6.334172e-04,50,200,1000.0000
+logistic_stepwise,6,1.843841,6,0.560,0.376,5792.593,1849.013,1.697802e-02,5.419432e-03,50,200,1705.9105
+logistic_sigmoid,4,1.636966,4,0.720,0.707,2277.853,82.687,1.138926e-02,4.134365e-04,50,200,1000.0000
